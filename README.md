@@ -1,3 +1,5 @@
 # loan-biodata
-Loan Biodata SAN Format Agent - Payslip Upload and Location based nearest office with pincode.
-Final Format: B Name, A/c, Dob, Doj (DOB+26), Dor (DOB+61), Employe id, Working with pincode.
+
+Payslip nunchi SAN format biodata tayaru chese page. Format: B Name, A/c, DOB, DOJ, DOR (DOB + retirement age), Employee id, Working place with pincode, Cell no.
+
+Customer details ee repo lo eppudu pettakudadu. Page lo type chesinavi browser lone untayi, save avvavu.
